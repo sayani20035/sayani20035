@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi I'm Sayani 👋
 
-<!--
-**sayani20035/sayani20035** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- 🎓 Final Year B.Tech CSE Student  
+- 💻 Python Learner | Aspiring Backend Developer  
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on: Beginner-level Python projects  
+- 🌱 I’m currently learning: Flask, APIs  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 👯 I’m looking to collaborate on: Beginner-friendly Python projects  
+- 🤔 I’m looking for help with: Backend development concepts  
+
+- 💬 Ask me about: Python basics, Git & GitHub  
+- 📫 How to reach me: chatterjeesayani284@gmail.com  
+
+- 😄 Pronouns: she/her  
+- ⚡ Fun fact: I’m improving my skills every day 🚀  
+
+---
+
+## 🛠️ Tech Stack
+- Python (Basics)  
+- HTML, CSS  
+- Git, GitHub
