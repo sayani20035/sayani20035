@@ -1,23 +1,23 @@
-## Hi I'm Sayani 👋
+## Hi, I'm Sayani 👋
 
 - 🎓 Final Year B.Tech CSE Student  
 - 💻 Python Learner | Aspiring Backend Developer  
 
-- 🔭 I’m currently working on: Beginner-level Python projects  
-- 🌱 I’m currently learning: Flask, APIs  
+- 🔭 Working on: Beginner-level Python projects  
+- 🌱 Learning: Flask, APIs  
 
-- 👯 I’m looking to collaborate on: Beginner-friendly Python projects  
-- 🤔 I’m looking for help with: Backend development concepts  
+- 👯 Open to collaborate on: Beginner Python projects  
+- 🤔 Seeking help in: Backend development concepts  
 
 - 💬 Ask me about: Python basics, Git & GitHub  
-- 📫 How to reach me: chatterjeesayani284@gmail.com  
+- 📫 Reach me at: chatterjeesayani284@gmail.com  
 
 - 😄 Pronouns: she/her  
-- ⚡ Fun fact: I’m improving my skills every day 🚀  
+- ⚡ Focused on becoming a backend developer  
 
 ---
 
 ## 🛠️ Tech Stack
 - Python (Basics)  
 - HTML, CSS  
-- Git, GitHub
+- Git, GitHub  
